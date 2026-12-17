@@ -14,7 +14,7 @@ class StoreBookRequest extends FormRequest
 
     public function rules(): array
     {
-        // На GET (простий показ сторінки) валідувати нічого
+        // На GET (простий показ сторінки) валідувати нічого (звертання до метода)
         if (! $this->isMethod('post')) {
             return [];
         }
